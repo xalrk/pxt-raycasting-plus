@@ -1,0 +1,24 @@
+{
+    "name": "pxt-raycasting-plus",
+    "version": "0.1.0",
+    "description": "3D raycasting with stacked levels, correct jumping, and blocks that tell you what is on the screen",
+    "license": "MIT",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "README.md",
+        "layer.ts",
+        "render_raycasting.ts",
+        "render_blocks.ts",
+        "layer_blocks.ts",
+        "animation.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
